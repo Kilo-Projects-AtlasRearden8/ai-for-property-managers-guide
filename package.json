@@ -1,0 +1,13 @@
+{
+  "name": "ai-for-property-managers-guide",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Beginner manual and static HTML site for landlords and property managers using AI to log maintenance requests, draft lease notices, and organize vendor contacts. Published by Asdale Dynamics, LLC.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/verify.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
